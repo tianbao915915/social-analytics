@@ -1,0 +1,6 @@
+# Social Analytics API
+fastapi
+uvicorn
+pydantic
+python-multipart
+jinja2
